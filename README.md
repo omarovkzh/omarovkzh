@@ -2,7 +2,7 @@
 
 ### An aspiring finance engineer
 
-- 🔭 I'm currently working on **Akyl Startup which organize all finance work for small and middle businesses**
+- 🔭 I'm currently working on **qualification**
 
 - 🌱 I'm currently learning **Full Stack Developing**
 
